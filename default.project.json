@@ -1,0 +1,29 @@
+{
+  "name": "AFTERHOURS",
+  "serveAddress": "127.0.0.1",
+  "servePort": 34872,
+  "emitLegacyScripts": true,
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "AfterhoursShared": { "$path": "src/shared", "$ignoreUnknownInstances": false }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "AfterhoursServer": { "$path": "src/server", "$ignoreUnknownInstances": false }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "AfterhoursClient": { "$path": "src/client", "$ignoreUnknownInstances": false }
+      }
+    }
+  }
+}
